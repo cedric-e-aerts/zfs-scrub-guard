@@ -1,0 +1,7 @@
+.env
+data/
+.ruff_cache/
+*.orig
+*.swp
+.env.*.local
+*.log
