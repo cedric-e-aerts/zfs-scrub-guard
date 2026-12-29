@@ -1,0 +1,1 @@
+Reads pool names from git diff stdin while skipping # comments, checks ZFS scrub health, and reports degraded pools on stderr with exit codes.
